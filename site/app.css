@@ -521,6 +521,7 @@ body.has-detail main.wrap { padding-bottom: 260px; }
 @media (max-width: 560px) { .host-tag { display: none; } .topbar--host { grid-template-columns: 1fr auto; } }
 .setup-grid--even { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .modes--stack { grid-template-columns: minmax(0, 1fr); }
+.modes--stack .change-wrap { grid-column: auto; }
 @media (max-width: 760px) { .setup-grid--even { grid-template-columns: minmax(0, 1fr); } }
 .mine { list-style: none; margin: 0; padding: 0; display: grid; }
 .mine li { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
