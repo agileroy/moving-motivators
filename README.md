@@ -51,7 +51,7 @@ Site statique (HTML, CSS, JavaScript en modules, sans build), publié sur GitHub
 - `site/js/team-store.js` : seul module qui parle à Firebase ;
 - `site/js/team-participant.js` : côté participant (bandeau, partage, retrait) ;
 - `site/js/facilitator.js` : page d'animation (`equipe.html`) ;
-- `database.rules.json` : règles de sécurité de la base, limitées à la branche `movingMotivators` (projet désigné par `firebase.json` et `.firebaserc`). Elles sont publiées automatiquement à chaque push sur `main`, après les tests, par le job `rules` du workflow (Firebase CLI avec le compte de service du secret `FIREBASE_SERVICE_ACCOUNT`) ; sans ce secret, le job est sauté avec un avertissement et les règles sont à publier à la main dans la console Firebase.
+- `database.rules.json` : règles de sécurité de la base, limitées à la branche `movingMotivators` (projet désigné par `firebase.json` et `.firebaserc`). Elles sont publiées automatiquement à chaque push sur `main`, après les tests, par le job `rules` du workflow (Firebase CLI avec le compte de service du secret `FIREBASE_SERVICE_ACCOUNT`) ; sans ce secret, le job est sauté avec un avertissement et les règles sont à publier à la main dans la console Firebase. Le projet Firebase est partagé avec [Managers Fears](https://github.com/agileroy/manager-fears) (branche `managerFears`) et les règles d'une base se publient d'un seul bloc : avant de publier, le job lit les règles de Managers Fears dans son dépôt et les fusionne avec les nôtres (`scripts/merge-rules.mjs`) ; si elles sont illisibles, rien n'est publié. Managers Fears fait la même chose en sens inverse.
 
 ### Données (branche `movingMotivators`)
 

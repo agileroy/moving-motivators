@@ -34,14 +34,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Publier les règles de la Realtime Database
+      # La base est partagée avec Managers Fears et ses règles se publient d'un seul bloc :
+      # on y ajoute la branche managerFears, lue dans son dépôt, pour ne pas l'effacer.
+      # Si elle est illisible, on ne publie rien.
+      - name: Publier les règles de la Realtime Database (avec celles de Managers Fears)
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: |
+          set -euo pipefail
           if [ -z "$FIREBASE_SERVICE_ACCOUNT" ]; then
             echo "::warning::Secret FIREBASE_SERVICE_ACCOUNT absent : règles non publiées (à publier à la main dans la console Firebase)."
             exit 0
           fi
+          curl -fsSL https://raw.githubusercontent.com/agileroy/manager-fears/main/database.rules.json -o "$RUNNER_TEMP/mf.rules.json"
+          node scripts/merge-rules.mjs database.rules.json "$RUNNER_TEMP/mf.rules.json" > "$RUNNER_TEMP/merged.rules.json"
+          cp "$RUNNER_TEMP/merged.rules.json" database.rules.json
+          grep -q '"movingMotivators"' database.rules.json
+          grep -q '"managerFears"' database.rules.json
           key="$RUNNER_TEMP/firebase-sa.json"
           printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$key"
           GOOGLE_APPLICATION_CREDENTIALS="$key" npx --yes firebase-tools@15 deploy --only database --non-interactive
