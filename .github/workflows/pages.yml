@@ -67,9 +67,9 @@ jobs:
       - uses: actions/checkout@v6
       - name: Versionner les fichiers (évite les styles et scripts en cache après une mise à jour)
         run: grep -rl "__VERSION__" site | xargs sed -i "s/__VERSION__/${GITHUB_SHA::8}/g"
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v4
