@@ -40,7 +40,7 @@ Comme pour le poker planning, le VPN de l'entreprise (proxy Zscaler) bloque Fire
 
 ## Tuto vidéo
 
-Un tuto de 1 min 25 (bouton « Voir le tuto vidéo » à l'étape Découvrir, en français) montre l'exercice seul de bout en bout (découvrir, classer, évaluer, débriefer), puis la création d'une séance d'équipe. Fichiers : `site/video/tuto.mp4`, aperçu `.jpg`, sous-titres `.vtt` ; composant `site/js/tuto-video.js` (rien n'est chargé avant le clic).
+Un tuto de 1 min 25, intégré directement dans le bandeau de l'étape Découvrir (en français ; en anglais, un éventail de cartes le remplace), montre l'exercice seul de bout en bout (découvrir, classer, évaluer, débriefer), puis la création d'une séance d'équipe. Fichiers : `site/video/tuto.mp4`, aperçu `.jpg`, sous-titres `.vtt`  (la vidéo ne se charge qu'à la lecture).
 
 ## Architecture
 

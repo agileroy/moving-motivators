@@ -93,17 +93,32 @@ function navButtons(nextLabel, blockedReason = null) {
 
 /* ---------- Étape 1 : découvrir ---------- */
 
+const HERO_HUES = [222, 152, 22];   // pastilles des trois étapes du bandeau
+const HERO_FAN = ['curiosity', 'mastery', 'freedom', 'relatedness', 'goal'];   // éventail affiché à la place de la vidéo (anglais)
+
 function renderStep1() {
   const tx = t();
   const deck = Object.keys(MOTIVATORS);
   return `
-  <div class="intro">
-    <h1 tabindex="-1">${esc(tx.s1Title)}</h1>
-    <p class="lede">${esc(tx.s1Lede)}</p>
-    ${lang === 'fr' ? '<p class="tuto"><button type="button" class="tuto-btn" data-tuto="video/tuto" data-title="Tuto · Moving Motivators" data-duration="1 min 25">Voir le tuto vidéo</button></p>' : ''}
-    <p class="resume">${esc(tx.resumeLead)} <button type="button" class="link-btn" id="open-json" aria-describedby="resume-hint">${esc(tx.resumeAction)}</button>
-      <span class="resume-hint" id="resume-hint">${esc(tx.resumeHint)}</span></p>
-  </div>
+  <section class="hero">
+    <div class="hero-text">
+      <span class="hero-kicker"><span class="hero-dot" aria-hidden="true"></span>${esc(tx.heroKicker)}</span>
+      <h1 tabindex="-1">${esc(tx.heroTitle[0])}<em>${esc(tx.heroTitle[1])}</em>${esc(tx.heroTitle[2])}</h1>
+      <p class="lede">${esc(tx.s1Lede)}</p>
+      <ol class="hero-steps">
+        ${tx.heroSteps.map(([b, rest], i) => `<li><span class="hs-num" style="--h:${HERO_HUES[i]}" aria-hidden="true">${i + 1}</span><span><strong>${esc(b)}</strong> ${esc(rest)}</span></li>`).join('')}
+      </ol>
+      <p class="resume">${esc(tx.resumeLead)} <button type="button" class="link-btn" id="open-json" aria-describedby="resume-hint">${esc(tx.resumeAction)}</button>
+        <span class="resume-hint" id="resume-hint">${esc(tx.resumeHint)}</span></p>
+    </div>
+    ${lang === 'fr' ? `<figure class="hero-video">
+      <video controls playsinline preload="metadata" poster="video/tuto.jpg" aria-label="Tuto vidéo : Moving Motivators">
+        <source src="video/tuto.mp4" type="video/mp4">
+        <track kind="captions" src="video/tuto.vtt" srclang="fr" label="Français">
+      </video>
+    </figure>` : `<div class="hero-fan" aria-hidden="true">${HERO_FAN.map((id, i) => `<div class="hero-fan-card" style="--i:${i - 2}">${card(id, 'mcard--board')}</div>`).join('')}</div>`}
+  </section>
+  <h2 class="deck-title">${esc(tx.s1DeckLabel)}</h2>
   <ul class="deck-strip" aria-label="${esc(tx.s1DeckLabel)}">
     ${deck.map((id) => `<li><button type="button" class="deck-card" data-detail="${id}" aria-label="${esc(m(id).name)}">${card(id, 'mcard--board')}</button></li>`).join('')}
   </ul>

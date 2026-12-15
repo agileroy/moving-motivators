@@ -310,6 +310,13 @@ export const UI = {
     footer: 'Moving Motivators est un exercice de Management 3.0. Cartes, pictogrammes et textes de cet outil : création originale. Vos réponses restent dans ce navigateur.',
 
     s1Title: 'Découvrez les dix motivations',
+    heroKicker: 'Management 3.0 · seul ou en équipe',
+    heroTitle: ['Qu’est-ce qui vous fait ', 'vraiment', ' avancer\u00a0?'],
+    heroSteps: [
+      ['Classez', 'les dix motivations, de la moins à la plus importante pour vous.'],
+      ['Évaluez', 'ce que votre situation, ou un changement, fait à chacune.'],
+      ['Débriefez', 'seul, ou comparez les classements de l\'équipe en direct.'],
+    ],
     s1Lede: 'Dix cartes, dix sources de motivation au travail. Il n\'y a pas de bonne réponse : ce qui compte, c\'est ce qui vous fait avancer, vous. Vous lirez chaque carte en détail en la piochant, à l\'étape suivante.',
     s1DeckLabel: 'Les dix cartes',
     s1DeckHint: 'Touchez une carte pour lire sa définition, si vous voulez la découvrir dès maintenant.',
@@ -541,6 +548,13 @@ export const UI = {
     footer: 'Moving Motivators is a Management 3.0 practice. The cards, icons and texts in this tool are original. Your answers stay in this browser.',
 
     s1Title: 'Discover the ten motivators',
+    heroKicker: 'Management 3.0 · solo or as a team',
+    heroTitle: ['What ', 'really', ' drives you?'],
+    heroSteps: [
+      ['Rank', 'the ten motivators, from least to most important to you.'],
+      ['Assess', 'what your situation, or a change, does to each one.'],
+      ['Debrief', 'on your own, or compare the team\'s rankings live.'],
+    ],
     s1Lede: 'Ten cards, ten sources of motivation at work. There is no right answer: what matters is what drives you. You will read each card in detail as you draw it, in the next step.',
     s1DeckLabel: 'The ten cards',
     s1DeckHint: 'Tap a card to read its definition, if you want to look at it now.',
