@@ -48,7 +48,7 @@ Site statique (HTML, CSS, JavaScript en modules, sans build), publié sur GitHub
 
 - `site/js/core.js` : logique pure (classement, positions, analyse, compte rendu, validation des fichiers), testée avec Node.js ;
 - `site/js/i18n.js` : textes FR / EN et contenu des cartes ;
-- `site/js/icons.js` : pictogrammes des cartes ;
+- `site/js/icons.js` et `site/img/cards/` : illustrations officielles des cartes (WebP 320 × 320, fond transparent, extraites du PDF des cartes Management 3.0 en français) ;
 - `site/js/app.js` : interface, glisser-déposer (pointeur : souris et tactile), clavier, thème, export ;
 - `site/js/shared.js` : briques communes aux deux pages (cartes, tableau, langue, thème, QR code) ;
 - `site/js/team-core.js` : séances d'équipe, logique pure (données échangées, vue d'équipe), testée avec Node.js ;
@@ -85,4 +85,4 @@ Le projet suit le développement piloté par les spécifications avec [OpenSpec]
 
 ## Droits
 
-Moving Motivators est une pratique de Management 3.0. Les cartes, pictogrammes, définitions, exemples et questions de cet outil sont une création originale : ce ne sont pas les cartes officielles.
+Moving Motivators est une pratique de [Management 3.0](https://management30.com/practice/moving-motivators/) créée par Jurgen Appelo. Les illustrations des cartes (`site/img/cards/`) et leurs couleurs viennent des cartes officielles Management 3.0. Les définitions, exemples et questions de cet outil sont une création originale.

@@ -183,10 +183,10 @@ textarea.field { resize: vertical; line-height: 1.45; }
   overflow: hidden;
 }
 .mcard::before { /* bandeau de couleur en tête de carte */
-  content: ""; position: absolute; inset: 0 0 auto 0; height: 7%;
-  background: hsl(var(--h) var(--c-band));
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 8%;
+  background: var(--band, hsl(var(--h) var(--c-band)));
 }
-.mcard-icon { width: 58%; height: auto; flex: none; }
+.mcard-icon { width: 80%; height: auto; flex: none; aspect-ratio: 1; object-fit: contain; pointer-events: none; user-select: none; }
 .mcard-name {
   font-family: var(--display); font-weight: 700;
   font-size: clamp(10px, 14cqi, 17px); line-height: 1.1; text-align: center;
@@ -195,7 +195,7 @@ textarea.field { resize: vertical; line-height: 1.45; }
 .mcard--full { width: 132px; flex: none; padding: 18px 10px 14px; gap: 10px; }
 .mcard--mini { width: 44px; flex: none; padding: 7px 4px 3px; border-radius: 7px; }
 .mcard--mini .mcard-name { display: none; }
-.mcard--mini .mcard-icon { width: 80%; }
+.mcard--mini .mcard-icon { width: 96%; }
 
 /* ---------- Étape 1 ---------- */
 

@@ -5,7 +5,8 @@ export const LANGS = ['fr', 'en'];
 
 export const MOTIVATORS = {
   curiosity: {
-    hue: 185,
+    hue: 39,
+    band: '#f9a70d',
     fr: {
       name: 'Curiosité',
       tagline: 'Avoir des choses à explorer, à comprendre, à expérimenter.',
@@ -34,7 +35,8 @@ export const MOTIVATORS = {
     },
   },
   honor: {
-    hue: 248,
+    hue: 194,
+    band: '#40c1ea',
     fr: {
       name: 'Honneur',
       tagline: 'Travailler en accord avec mes valeurs et celles de mon équipe.',
@@ -63,7 +65,8 @@ export const MOTIVATORS = {
     },
   },
   acceptance: {
-    hue: 325,
+    hue: 61,
+    band: '#e6ea08',
     fr: {
       name: 'Acceptation',
       tagline: 'Être accepté tel que je suis, avec mes idées et ma façon de travailler.',
@@ -92,7 +95,8 @@ export const MOTIVATORS = {
     },
   },
   mastery: {
-    hue: 28,
+    hue: 158,
+    band: '#66caa6',
     fr: {
       name: 'Maîtrise',
       tagline: 'Relever des défis à ma mesure et progresser dans mon métier.',
@@ -121,7 +125,8 @@ export const MOTIVATORS = {
     },
   },
   power: {
-    hue: 0,
+    hue: 69,
+    band: '#9bb122',
     fr: {
       name: 'Pouvoir',
       tagline: 'Avoir de l\'influence sur ce qui se passe autour de moi.',
@@ -150,7 +155,8 @@ export const MOTIVATORS = {
     },
   },
   freedom: {
-    hue: 150,
+    hue: 359,
+    band: '#ef2e32',
     fr: {
       name: 'Liberté',
       tagline: 'Être autonome dans mon travail et mes responsabilités.',
@@ -179,7 +185,8 @@ export const MOTIVATORS = {
     },
   },
   relatedness: {
-    hue: 285,
+    hue: 142,
+    band: '#33b764',
     fr: {
       name: 'Relations',
       tagline: 'Entretenir de bonnes relations avec les personnes avec qui je travaille.',
@@ -208,7 +215,8 @@ export const MOTIVATORS = {
     },
   },
   order: {
-    hue: 212,
+    hue: 333,
+    band: '#f9b2d2',
     fr: {
       name: 'Ordre',
       tagline: 'Disposer d\'assez de règles et de repères pour travailler sereinement.',
@@ -237,7 +245,8 @@ export const MOTIVATORS = {
     },
   },
   goal: {
-    hue: 46,
+    hue: 254,
+    band: '#422d84',
     fr: {
       name: 'But',
       tagline: 'Voir le sens de mon travail et son lien avec ce qui compte pour moi.',
@@ -266,7 +275,8 @@ export const MOTIVATORS = {
     },
   },
   status: {
-    hue: 92,
+    hue: 328,
+    band: '#f35aac',
     fr: {
       name: 'Statut',
       tagline: 'Occuper une position reconnue par les autres.',
@@ -307,7 +317,7 @@ export const UI = {
     stepOf: (n) => `Étape ${n} sur 4`,
     back: 'Retour',
     next: 'Continuer',
-    footer: 'Moving Motivators est un exercice de Management 3.0. Cartes, pictogrammes et textes de cet outil : création originale. Vos réponses restent dans ce navigateur.',
+    footer: 'Moving Motivators est un exercice de Management 3.0. Illustrations et couleurs des cartes : Management 3.0 ; définitions, exemples et questions : création de cet outil. Vos réponses restent dans ce navigateur.',
 
     s1Title: 'Découvrez les dix motivations',
     heroKicker: 'Management 3.0 · seul ou en équipe',
@@ -545,7 +555,7 @@ export const UI = {
     stepOf: (n) => `Step ${n} of 4`,
     back: 'Back',
     next: 'Continue',
-    footer: 'Moving Motivators is a Management 3.0 practice. The cards, icons and texts in this tool are original. Your answers stay in this browser.',
+    footer: 'Moving Motivators is a Management 3.0 practice. Card illustrations and colours: Management 3.0; definitions, examples and questions: written for this tool. Your answers stay in this browser.',
 
     s1Title: 'Discover the ten motivators',
     heroKicker: 'Management 3.0 · solo or as a team',

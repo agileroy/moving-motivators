@@ -68,7 +68,7 @@ export async function copyText(text) {
 export const levelLabelsFor = (lang, mode) => (mode === 'change' ? UI[lang].levelsChange : UI[lang].levelsToday);
 
 export function card(id, lang, cls = '') {
-  return `<div class="mcard ${cls}" style="--h:${MOTIVATORS[id].hue}" data-id="${id}">${icon(id)}<span class="mcard-name">${esc(MOTIVATORS[id][lang].name)}</span></div>`;
+  return `<div class="mcard ${cls}" style="--h:${MOTIVATORS[id].hue};--band:${MOTIVATORS[id].band}" data-id="${id}">${icon(id)}<span class="mcard-name">${esc(MOTIVATORS[id][lang].name)}</span></div>`;
 }
 
 /** Tableau d'évaluation : une piste par carte, de la moins à la plus importante. */
