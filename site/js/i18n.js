@@ -222,7 +222,7 @@ export const MOTIVATORS = {
       tagline: 'Disposer d\'assez de règles et de repères pour travailler sereinement.',
       examples: [
         'Une Definition of Done claire et partagée',
-        'Des cérémonies à heure fixe, qui commencent à l\'heure',
+        'Des réunions à heure fixe, qui commencent à l\'heure',
         'Savoir qui décide de quoi',
       ],
       questions: [
@@ -235,7 +235,7 @@ export const MOTIVATORS = {
       tagline: 'Having enough rules and landmarks to work with peace of mind.',
       examples: [
         'A clear, shared Definition of Done',
-        'Ceremonies at fixed times that start on time',
+        'Meetings at fixed times that start on time',
         'Knowing who decides what',
       ],
       questions: [
