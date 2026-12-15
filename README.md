@@ -38,6 +38,10 @@ Comme pour le poker planning, le VPN de l'entreprise (proxy Zscaler) bloque Fire
 - **Exercice seul** : aucune donnée ne quitte le navigateur (Firebase n'est même pas chargé).
 - **Séance d'équipe** : seuls les tableaux partagés volontairement vont dans Firebase. Les règles de sécurité garantissent que chaque participant ne lit et n'écrit que son propre tableau, et que seuls les navigateurs qui présentent la clé d'animation lisent tous les tableaux. En séance anonyme, la base refuse tout prénom. Les tableaux restent jusqu'à la suppression de la séance : la supprimer après le débrief.
 
+## Tuto vidéo
+
+Un tuto de 1 min 25 (bouton « Voir le tuto vidéo » à l'étape Découvrir, en français) montre l'exercice seul de bout en bout (découvrir, classer, évaluer, débriefer), puis la création d'une séance d'équipe. Fichiers : `site/video/tuto.mp4`, aperçu `.jpg`, sous-titres `.vtt` ; composant `site/js/tuto-video.js` (rien n'est chargé avant le clic).
+
 ## Architecture
 
 Site statique (HTML, CSS, JavaScript en modules, sans build), publié sur GitHub Pages. Les séances d'équipe utilisent Firebase Realtime Database (connexion anonyme), branche `movingMotivators` du projet Firebase propre à l'outil (`moving-motivators-vleroy`).

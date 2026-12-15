@@ -100,6 +100,7 @@ function renderStep1() {
   <div class="intro">
     <h1 tabindex="-1">${esc(tx.s1Title)}</h1>
     <p class="lede">${esc(tx.s1Lede)}</p>
+    ${lang === 'fr' ? '<p class="tuto"><button type="button" class="tuto-btn" data-tuto="video/tuto" data-title="Tuto · Moving Motivators" data-duration="1 min 25">Voir le tuto vidéo</button></p>' : ''}
     <p class="resume">${esc(tx.resumeLead)} <button type="button" class="link-btn" id="open-json" aria-describedby="resume-hint">${esc(tx.resumeAction)}</button>
       <span class="resume-hint" id="resume-hint">${esc(tx.resumeHint)}</span></p>
   </div>
