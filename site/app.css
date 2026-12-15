@@ -702,3 +702,6 @@ body.has-detail main.wrap { padding-bottom: 260px; }
 /* Cibles tactiles d'au moins 32 px sur téléphone */
 .lang button { min-height: 32px; }
 .brand { min-height: 36px; }
+
+/* Téléphone : les cartes remontent, la vidéo et le déroulé (dit aussi dans la vidéo) passent en version courte */
+@media (max-width: 560px) { .hero .hero-steps { display: none; } .hero { gap: 16px; } }
