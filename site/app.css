@@ -689,3 +689,12 @@ body.has-detail main.wrap { padding-bottom: 260px; }
   .debrief-board > h2, .debrief-board > .hint, .debrief-board > .panel-hint { display: none; }
   .mcard, .track, .dist, .cell i, .avg-mark, .tlanes .cell.is-zero, .lanes::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
+
+/* Lien vers la boîte à outils, dans l'en-tête de chaque outil */
+.toolbox-link {
+  display: inline-flex; align-items: center; gap: 6px; flex: none;
+  padding: 6px 10px; border: 1px solid transparent; border-radius: 999px;
+  color: inherit; font-size: 14px; font-weight: 600; text-decoration: none; opacity: .8;
+}
+.toolbox-link:hover, .toolbox-link:focus-visible { opacity: 1; border-color: currentColor; }
+@media (max-width: 560px) { .toolbox-link span { display: none; } .toolbox-link { padding: 8px; } }
