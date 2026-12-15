@@ -63,7 +63,7 @@ function renderChrome() {
   $('#stepper').innerHTML = tx.steps.map((label, i) => {
     const n = i + 1;
     const current = n === state.step;
-    return `<li><button type="button" data-step="${n}" ${n > state.reached || (n > 2 && !rankingDone(state)) ? 'disabled' : ''} ${current ? 'aria-current="step"' : ''} aria-label="${esc(`${tx.stepOf(n)} : ${label}`)}"><span class="step-n">${n}</span><span class="step-label">${esc(label)}</span></button></li>`;
+    return `<li><button type="button" data-step="${n}" ${n > state.reached || (n > 2 && !rankingDone(state)) ? 'disabled' : ''} ${current ? 'aria-current="step"' : ''}><span class="step-n">${n}</span><span class="step-label">${esc(label)}</span><span class="sr-only"> (${esc(tx.stepOf(n))})</span></button></li>`;
   }).join('');
   $$('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   $('.lang').setAttribute('aria-label', tx.langLabel);
