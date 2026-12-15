@@ -698,3 +698,7 @@ body.has-detail main.wrap { padding-bottom: 260px; }
 }
 .toolbox-link:hover, .toolbox-link:focus-visible { opacity: 1; border-color: currentColor; }
 @media (max-width: 560px) { .toolbox-link span { display: none; } .toolbox-link { padding: 8px; } }
+
+/* Cibles tactiles d'au moins 32 px sur téléphone */
+.lang button { min-height: 32px; }
+.brand { min-height: 36px; }
